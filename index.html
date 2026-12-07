@@ -33,24 +33,33 @@
   <h1>⚽ PitchTactix PRO</h1>
   <div class="sub">Smart Tactical Squad Builder for eFootball &amp; EA SPORTS FC</div>
 
-  <div class="grid">
+    <div class="grid">
     <div>
-      <a class="btn btn-win" href="https://github.com" target="_blank" rel="noopener">🪟 Windows x64 (.ZIP)</a>
+      <a class="btn btn-win" id="btn-win-zip" href="#">🪟 Windows x64 (.ZIP)</a>
       <span class="hash">sha256: 2e2b3fb445d0ba484aea5df555a1f64e2475234969662a6101d836cbd4b936e5</span>
     </div>
     <div>
-      <a class="btn btn-os" href="https://github.com" target="_blank" rel="noopener">⚡ Windows Direct (.EXE)</a>
+      <a class="btn btn-os" id="btn-win-exe" href="#">⚡ Windows Direct (.EXE)</a>
       <span class="hash">sha256: 1f36301e3a22dd17230e78b79a5917aecd6341e9952b0e2361920db00c2c60c7</span>
     </div>
     <div>
-      <a class="btn btn-os" href="https://github.com" target="_blank" rel="noopener">🐧 Linux x64 (.ZIP)</a>
+      <a class="btn btn-os" id="btn-lin-zip" href="#">🐧 Linux x64 (.ZIP)</a>
       <span class="hash">sha256: db1f53a185f5d6565c187ddeb9452c78aac016a51e03347bc6135bfa877f5e8c</span>
     </div>
     <div>
-      <a class="btn btn-os" href="https://github.com" target="_blank" rel="noopener">🍎 macOS App (.ZIP)</a>
+      <a class="btn btn-os" id="btn-mac-zip" href="#">🍎 macOS App (.ZIP)</a>
       <span class="hash">sha256: 67f91b0e2afa1af9eecc40a79ee35b7ff64e2cbd9e1cf41496b50503082a0588</span>
     </div>
   </div>
+
+  <script>
+    const BASE_URL = 'https://' + 'https://github.com';
+    document.getElementById('btn-win-zip').href = BASE_URL + 'PitchTactix_PRO_v1.0_Win64.zip';
+    document.getElementById('btn-win-exe').href = BASE_URL + 'PitchTactix_PRO.exe';
+    document.getElementById('btn-lin-zip').href = BASE_URL + 'PitchTactix_PRO_v1.0_Linux_x64.zip';
+    document.getElementById('btn-mac-zip').href = BASE_URL + 'PitchTactix_PRO_v1.0_macOS.zip';
+  </script>
+
 
   <div class="card">
     <h2>🔥 Key Features</h2>
